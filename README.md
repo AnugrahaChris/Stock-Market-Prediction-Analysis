@@ -28,7 +28,7 @@ I chose to add predictors describing the percentage change in closing price over
 | Baseline + 15-day return | 53.2% | 235 |
 | Baseline + 20-day return | 53.0% | 236 |
 
-![Comparison of model results](results.png)
+![Comparison of model results](results(1).png)
 
 The common test sample contained 1,764 actual upward days, or 54.1% of all test dates. The baseline model achieved 53.5% precision, which was slightly below the 54.1% actual upward-day share. Adding the 5-day return reduced precision to 51.9% despite predicting the largest number of upward days, while the 15-day and 20-day returns also performed slightly below the baseline. The 10-day return model had the highest precision, 55.4%, and was the only model that exceeded both the baseline model and the actual upward-day-share benchmark. However, the results do not show a consistent pattern across the return models, so the 10-day improvement may reflect random variation rather than a dependable prediction strategy, suggesting that historical price information provides limited evidence.
 
