@@ -1,3 +1,4 @@
+
 # Stock-Market-Prediction-Analysis
 Backtesting of a Random Forest model that predicts next-day S&amp;P 500 direction using daily market data and 5–20 trading-day return predictors
 
@@ -18,12 +19,22 @@ I chose to add predictors describing the percentage change in closing price over
 
 
 ## Results
-Present and explain your principal findings. Insert relevant figures or tables here.
+
+| Model | Precision | Predicted upward days |
+|---|---:|---:|
+| Baseline | 53.5% | 258 |
+| Baseline + 5-day return | 51.9% | 266 |
+| Baseline + 10-day return | 55.4% | 240 |
+| Baseline + 15-day return | 53.2% | 235 |
+| Baseline + 20-day return | 53.0% | 236 |
+
+![Comparison of model results](results.png)
+
 The common test sample contained 1,764 actual upward days, or 54.1% of all test dates. The baseline model achieved 53.5% precision, which was slightly below the 54.1% actual upward-day share. Adding the 5-day return reduced precision to 51.9% despite predicting the largest number of upward days, while the 15-day and 20-day returns also performed slightly below the baseline. The 10-day return model had the highest precision, 55.4%, and was the only model that exceeded both the baseline model and the actual upward-day-share benchmark. However, the results do not show a consistent pattern across the return models, so the 10-day improvement may reflect random variation rather than a dependable prediction strategy, suggesting that historical price information provides limited evidence.
 
 
 ## Conclusions and Limitations
-Explain what you learned about your research question and identify important limitations.
+
 The results are somewhat consistent with the random walk hypothesis and weak-form efficient market hypothesis, which suggest that historical price information may contain little information about next-day market direction/performance. The baseline model’s precision was 0.535, below the actual upward-day share of 0.541. Adding return predictors produced mixed results - the 5, 15, and 20-day returns lowered precision, while the 10-day return increased precision to 0.554. This small improvement in precision may imply that a 10-trading-day return contains limited short-term information, but it could also have resulted from random variation because several return models were tested and only one performed better. An important limitation to take note of is that precision measures only the proportion of predicted upward days that were actually upward, so it does not measure the size of gains, losses or missed upward days. Additionally, the 10-day model was selected after examining results from several models, so its performance should not be treated as evidence that the predictor will work in new market data. The analysis also relies only on historical S&P 500 price and volume information, which may not capture economic conditions, interest rates, news, or world events. Additional analysis could involve selecting the model using earlier data and then evaluating it on an untouched block of data, while reporting confidence intervals.
 
 
