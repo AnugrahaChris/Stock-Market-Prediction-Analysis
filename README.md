@@ -37,7 +37,7 @@ The results are somewhat consistent with the random walk hypothesis and weak-for
 
 
 ## Project Resources
-- [Jupyter Notebook](http://localhost:8888/notebooks/Downloads/Stock_Market_Final_Analysis.ipynb?)
+- [Jupyter Notebook](https://github.com/AnugrahaChris/Stock-Market-Prediction-Analysis/blob/main/Stock_Market_Final_Analysis%20(1).ipynb)
 - [Original Project](https://github.com/dataquestio/project-walkthroughs/blob/master/sp_500/market_prediction.ipynb)
 - [Data Source](https://finance.yahoo.com/quote/%5EGSPC/history/?frequency=1d&guccounter=1)
 - [Data Retrieval Library](https://ranaroussi.github.io/yfinance/)
